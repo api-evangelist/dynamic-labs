@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Dynamic is a web3 authentication and embedded wallet platform. It provides multi-chain login, embedded and smart wallets secured with MPC-TSS, onramps, and end-to-end user management through a developer dashboard, client SDKs, and an environment-scoped REST API for programmatically managing users, wallets, projects, webhooks, and token verification.
+Dynamic, now part of Fireblocks, offers embedded wallet and on‑chain finance solutions. It provides multi‑chain login, MPC‑TSS secured wallets, on‑ramps, and a developer dashboard with client SDKs and an environment‑scoped REST API for managing users, wallets, projects, webhooks, and token verification. The platform integrates with Fireblocks’ broader digital‑asset infrastructure for secure custody and transaction processing.
 
 **Areas:** Web3 · Authentication · Embedded Wallets · Wallets · MPC · Onboarding · Cryptocurrency
 
@@ -72,7 +72,7 @@ Dynamic is a web3 authentication and embedded wallet platform. It provides multi
 
 Everything profiled for Dynamic is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/dynamic-labs/](https://apis.io/providers/dynamic-labs/)** — or go straight to one of the APIs or properties below.
 
-### APIs (41)
+### APIs (57)
 
 - [Dynamic Analytics API](https://apis.io/apis/dynamic-labs/dynamic-labs-analytics-api/) — Retrieve aggregate environment analytics.
 - [Dynamic API Tokens API](https://apis.io/apis/dynamic-labs/dynamic-labs-api-tokens-api/) — Create and revoke environment-scoped API tokens.
@@ -106,25 +106,84 @@ Everything profiled for Dynamic is published on APIs.io rather than in this repo
 - [Dynamic SDK API](https://apis.io/apis/dynamic-labs/dynamic-labs-sdk-api/) — The SDK API from Dynamic — 124 operation(s) for sdk.
 - [Dynamic SDK Views API](https://apis.io/apis/dynamic-labs/dynamic-labs-sdk-views-api/) — The SDK Views API from Dynamic — 2 operation(s) for sdk views.
 - [Dynamic Sessions API](https://apis.io/apis/dynamic-labs/dynamic-labs-sessions-api/) — The Sessions API from Dynamic — 3 operation(s) for sessions.
-- [Dynamic Settings API](https://apis.io/apis/dynamic-labs/dynamic-labs-settings-api/) — The Settings API from Dynamic — 9 operation(s) for settings.
 - [Dynamic Test Account API](https://apis.io/apis/dynamic-labs/dynamic-labs-testaccount-api/) — The TestAccount API from Dynamic — 1 operation(s) for testaccount.
 - [Dynamic Visits API](https://apis.io/apis/dynamic-labs/dynamic-labs-visits-api/) — The Visits API from Dynamic — 1 operation(s) for visits.
 - [Dynamic Waas API](https://apis.io/apis/dynamic-labs/dynamic-labs-waas-api/) — The Waas API from Dynamic — 14 operation(s) for waas.
 - [Dynamic Wallet Connect API](https://apis.io/apis/dynamic-labs/dynamic-labs-walletconnect-api/) — The WalletConnect API from Dynamic — 1 operation(s) for walletconnect.
-- [Dynamic Allow Lists API](https://apis.io/apis/dynamic-labs/dynamic-labs-allow-lists-api/) — Gate authentication with allowlists.
 - [Dynamic Custom Hostnames API](https://apis.io/apis/dynamic-labs/dynamic-labs-custom-hostnames-api/) — The Custom Hostnames API from Dynamic — 2 operation(s) for custom hostnames.
 - [Dynamic MFA Settings API](https://apis.io/apis/dynamic-labs/dynamic-labs-mfa-settings-api/) — The MFA Settings API from Dynamic — 3 operation(s) for mfa settings.
 - [Dynamic User API Tokens API](https://apis.io/apis/dynamic-labs/dynamic-labs-user-api-tokens-api/) — The User API Tokens API from Dynamic — 2 operation(s) for user api tokens.
+- [Dynamic Admin Actions API](https://apis.io/apis/dynamic-labs/dynamic-labs-adminactions-api/) — Manage admin action requests that require approval from another administrator.
+- [Dynamic Authorized Clients API](https://apis.io/apis/dynamic-labs/dynamic-labs-authorizedclients-api/) — Manage first-party clients (CLI / MCP / demo / IDE plugins) authorized to act as a dashboard user. Surfaced under Profile → Authorized Clients.
+- [Dynamic Business Accounts API](https://apis.io/apis/dynamic-labs/dynamic-labs-businessaccounts-api/) — Administer the business accounts (multi-operator wallet containers) that end users create in an environment.
+- [Dynamic Captcha API](https://apis.io/apis/dynamic-labs/dynamic-labs-captcha-api/) — Configure captcha verification (provider, site key, secret key) for your environment.
+- [Dynamic Checkout API](https://apis.io/apis/dynamic-labs/dynamic-labs-checkout-api/) — Accept crypto payments and deposits from any wallet. Settle in any token you choose.
+- [Dynamic Client Grant API](https://apis.io/apis/dynamic-labs/dynamic-labs-clientgrant-api/) — OAuth 2.0 Device Authorization Grant flow (RFC 8628) used by first-party Dynamic clients (CLI, MCP server, demo apps, IDE plugins) to obtain a revocable,…
+- [Dynamic Exchanges API](https://apis.io/apis/dynamic-labs/dynamic-labs-exchanges-api/) — Configure exchange integrations (Coinbase, Binance, etc.) for fiat on-ramp within your environment.
+- [Dynamic Flow Analytics API](https://apis.io/apis/dynamic-labs/dynamic-labs-flowanalytics-api/) — Query aggregated analytics and paginated transaction lists for the Flow product.
+- [Dynamic Gasless API](https://apis.io/apis/dynamic-labs/dynamic-labs-gasless-api/) — Query billing summaries and paginated transaction lists for sponsored (gasless) transactions.
+- [Dynamic Kyb API](https://apis.io/apis/dynamic-labs/dynamic-labs-kyb-api/) — Verify a business's identity via AI Prise passthrough and check KYB tier status.
+- [Dynamic Organization Settings API](https://apis.io/apis/dynamic-labs/dynamic-labs-organizationsettings-api/) — Read and update organization-level settings such as approval workflow configuration.
+- [Dynamic Providers API](https://apis.io/apis/dynamic-labs/dynamic-labs-providers-api/) — List, enable, disable, and configure authentication providers (OAuth, email, wallet, SMS, etc.) for your environment.
+- [Dynamic Screening Policies API](https://apis.io/apis/dynamic-labs/dynamic-labs-screeningpolicies-api/) — Author per-provider address screening policies that map TRM and Chainalysis signals to block, alert, or allow, plus per-address exceptions. The sanctions…
+- [Dynamic Server API](https://apis.io/apis/dynamic-labs/dynamic-labs-server-api/) — Server-side SDK endpoints authenticated by environment API tokens.
+- [Dynamic Tokens API](https://apis.io/apis/dynamic-labs/dynamic-labs-tokens-api/) — Create and manage API tokens used to authenticate requests to the Dynamic API.
+- [Dynamic Yield API](https://apis.io/apis/dynamic-labs/dynamic-labs-yield-api/) — List yield vaults registered for your environment.
+- [Dynamic Zendesk API](https://apis.io/apis/dynamic-labs/dynamic-labs-zendesk-api/) — The Zendesk API from Dynamic — 1 operation(s) for zendesk.
+- [Dynamic Allow Lists API](https://apis.io/apis/dynamic-labs/dynamic-labs-allow-lists-api/) — Gate authentication with allowlists.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Dynamic Labs Webhooks](https://apis.io/asyncapis/dynamic-labs/dynamic-labs-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Dynamic Labs Agentic Access](https://apis.io/agentic-access/dynamic-labs/dynamic-labs-agentic-access/)
+- [Dynamic Agentic Access](https://apis.io/agentic-access/dynamic-labs/dynamic-labs-agentic-access/)
+
+#### JSON Schema (158)
+
+The data models the API reads and writes.
+
+- [AddDeeplinkUrlRequest](https://apis.io/schemas/dynamic-labs/dynamic-labs-add-deeplink-url-request/)
+- [AdminActionRequestListResponse](https://apis.io/schemas/dynamic-labs/dynamic-labs-admin-action-request-list-response/)
+- [AdminActionRequestResponse](https://apis.io/schemas/dynamic-labs/dynamic-labs-admin-action-request-response/)
+- [AdminActionReviewRequest](https://apis.io/schemas/dynamic-labs/dynamic-labs-admin-action-review-request/)
+- [Allowlist](https://apis.io/schemas/dynamic-labs/dynamic-labs-allowlist/)
+- [AllowlistEntry](https://apis.io/schemas/dynamic-labs/dynamic-labs-allowlist-entry/)
+- [AllowlistList](https://apis.io/schemas/dynamic-labs/dynamic-labs-allowlist-list/)
+- [ApiToken](https://apis.io/schemas/dynamic-labs/dynamic-labs-api-token/)
+- [ApiTokenList](https://apis.io/schemas/dynamic-labs/dynamic-labs-api-token-list/)
+- [AuthorizedClient](https://apis.io/schemas/dynamic-labs/dynamic-labs-authorized-client/)
+- [AuthorizedClientList](https://apis.io/schemas/dynamic-labs/dynamic-labs-authorized-client-list/)
+- [BackupKeySharesToLocationsWithUserIdRequest](https://apis.io/schemas/dynamic-labs/dynamic-labs-backup-key-shares-to-locations-with-user-id-request/)
+- [BillingSubscription](https://apis.io/schemas/dynamic-labs/dynamic-labs-billing-subscription/)
+- [BusinessAccountAdminDetail](https://apis.io/schemas/dynamic-labs/dynamic-labs-business-account-admin-detail/)
+- [BusinessAccountDetail](https://apis.io/schemas/dynamic-labs/dynamic-labs-business-account-detail/)
+- [BusinessAccountMember](https://apis.io/schemas/dynamic-labs/dynamic-labs-business-account-member/)
+- [BusinessAccountRolesAdminResponse](https://apis.io/schemas/dynamic-labs/dynamic-labs-business-account-roles-admin-response/)
+- [BusinessAccountSummary](https://apis.io/schemas/dynamic-labs/dynamic-labs-business-account-summary/)
+- [BusinessAccountsResponse](https://apis.io/schemas/dynamic-labs/dynamic-labs-business-accounts-response/)
+- [CaptchaSettings](https://apis.io/schemas/dynamic-labs/dynamic-labs-captcha-settings/)
+- [CaptchaSettingsCreateRequest](https://apis.io/schemas/dynamic-labs/dynamic-labs-captcha-settings-create-request/)
+- [CaptchaSettingsUpdateRequest](https://apis.io/schemas/dynamic-labs/dynamic-labs-captcha-settings-update-request/)
+- [ChainTokensResponse](https://apis.io/schemas/dynamic-labs/dynamic-labs-chain-tokens-response/)
+- [ChainalysisConfiguration](https://apis.io/schemas/dynamic-labs/dynamic-labs-chainalysis-configuration/)
+- [Checkout](https://apis.io/schemas/dynamic-labs/dynamic-labs-checkout/)
+- …and 133 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Dynamic Labs Context](https://apis.io/jsonld/dynamic-labs/dynamic-labs-context/)
 
 #### Collections (11)
 
@@ -142,55 +201,78 @@ Postman and Open Collection request collections.
 - [Dynamic Allowlists Wallets API](https://apis.io/collections/dynamic-labs/open-dynamic-labs-wallets-api/)
 - [Dynamic Allowlists Webhooks API](https://apis.io/collections/dynamic-labs/open-dynamic-labs-webhooks-api/)
 
+#### Overlays (2)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Dynamic Authorizedclients Api Certification Overlay](https://apis.io/overlays/dynamic-labs/dynamic-labs-authorizedclients-api-certification-overlay/)
+- [Dynamic Events Api Certification Overlay](https://apis.io/overlays/dynamic-labs/dynamic-labs-events-api-certification-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Dynamic API Rules](https://apis.io/rules/dynamic-labs/dynamic-labs-rules/)
+
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Dynamic Labs Authentication](https://apis.io/security/dynamic-labs/dynamic-labs-authentication/)
-- [Dynamic Labs Domain Security](https://apis.io/security/dynamic-labs/dynamic-labs-domain-security/)
-- [Dynamic Labs Trust Center](https://apis.io/security/dynamic-labs/dynamic-labs-trust-center/)
-- [Dynamic Labs Vulnerability Disclosure](https://apis.io/security/dynamic-labs/dynamic-labs-vulnerability-disclosure/)
+- [Dynamic Authentication](https://apis.io/security/dynamic-labs/dynamic-labs-authentication/)
+- [Dynamic Domain Security](https://apis.io/security/dynamic-labs/dynamic-labs-domain-security/)
+- [Dynamic Trust Center](https://apis.io/security/dynamic-labs/dynamic-labs-trust-center/)
+- [Dynamic Vulnerability Disclosure](https://apis.io/security/dynamic-labs/dynamic-labs-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Dynamic Labs Plans Pricing](https://apis.io/plans/dynamic-labs/dynamic-labs-plans-pricing/)
+- [Dynamic Plans Pricing](https://apis.io/plans/dynamic-labs/dynamic-labs-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Dynamic Labs Rate Limits](https://apis.io/rate-limits/dynamic-labs/dynamic-labs-rate-limits/)
+- [Dynamic Rate Limits](https://apis.io/rate-limits/dynamic-labs/dynamic-labs-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Dynamic Labs Finops](https://apis.io/finops/dynamic-labs/dynamic-labs-finops/)
+- [Dynamic Finops](https://apis.io/finops/dynamic-labs/dynamic-labs-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.dynamic.xyz)
+- [Website](https://www.fireblocks.com/dynamic)
 - [Documentation](https://docs.dynamic.xyz)
+- [Getting started](https://developers.fireblocks.com/reference/setup)
+- [API reference](https://developers.fireblocks.com/reference/api-overview)
+- [Pricing](http://www.fireblocks.com/pricing)
+- [Changelog](https://developers.fireblocks.com/changelog)
+- [Blog](https://www.fireblocks.com/resources/blog)
+- [Security](https://www.fireblocks.com/platforms/security)
+- [Compliance](https://www.dynamic.xyz/security)
+- [Terms of service](https://www.fireblocks.com/terms-of-use)
+- [Privacy policy](https://www.fireblocks.com/privacy-policy)
 - [GitHub](https://github.com/dynamic-labs)
+- [Status](https://status.fireblocks.com/)
 
 ## API Evangelist rating
 
-**Kin Score 31.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 35.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.4 |
-| Contract quality | 48.1 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Discoverability | 66.1 |
+| Contract quality | 52.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 29.8 |
-| Access clarity | 15.8 |
+| Access clarity | 12.8 |
 
-**Agent readiness 25.4** — agent-aware
+**Agent readiness 29.7** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -201,7 +283,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -213,6 +295,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 20.5** — Payments
 
